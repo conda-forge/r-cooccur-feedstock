@@ -4,7 +4,7 @@
 
 package:
   name: r-cooccur
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: cooccur_{{ version }}.tar.gz
@@ -14,7 +14,7 @@ source:
   sha256: 7ba202803bb9aaf0b11862c13f2ffd631fad0c1bf831c8ff447b3812217c8af2
 
 build:
-  number: 1007
+  number: 1008
   skip: true  # [win32]
   rpaths:
     - lib/R/lib/
